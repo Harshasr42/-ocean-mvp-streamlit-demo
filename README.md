@@ -1,6 +1,8 @@
-# Ocean MVP Streamlit Demo
+# Earlier demo with mock storage
 
-A comprehensive Ocean Data Integration Platform with Fisherman Dashboard built with Streamlit and FastAPI.
+Earlier Streamlit/FastAPI demonstration of ocean data and fisheries workflows. This demo uses mock storage; it is not a live vessel or catch reporting service.
+
+**Related repos:** [Integrated dashboard](https://github.com/Harshasr42/ocean-integrated-platform) · [FastAPI backend](https://github.com/Harshasr42/ocean-mvp-backend) · [Model training and tests](https://github.com/Harshasr42/ocean-mvp-streamlit)
 
 ## Features
 
